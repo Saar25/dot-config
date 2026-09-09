@@ -26,7 +26,7 @@ vim.lsp.config["vtsls"] = {
     end,
 }
 
-local servers = { "html", "cssls", "vtsls" }
+local servers = { "html", "cssls", "vtsls", "kotlin_language_server" }
 vim.lsp.enable(servers)
 
 -- read :h vim.lsp.config for changing options of lsp servers

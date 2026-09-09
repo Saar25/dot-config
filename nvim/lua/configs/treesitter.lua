@@ -8,5 +8,6 @@ return {
         "javascript",
         "typescript",
         "tsx",
+        "kotlin",
     },
 }
