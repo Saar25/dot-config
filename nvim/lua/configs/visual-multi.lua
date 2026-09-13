@@ -8,7 +8,6 @@ vim.g.VM_add_cursor_at_pos_no_mapping = 1
 vim.g.VM_maps = {
     ["Find Under"] = "<A-j>",
     ["Find Subword Under"] = "<A-j>",
-    ["Select All"] = "<Leader>a",
     ["Skip Region"] = "<A-S-J>",
-    ["Exit"] = "<C-C>",
+    ["Exit"] = "<Esc>",
 }
