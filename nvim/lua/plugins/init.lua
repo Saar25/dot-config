@@ -103,7 +103,14 @@ return {
             -- OPTIONAL:
             --   `nvim-notify` is only needed, if you want to use the notification view.
             --   If not available, we use `mini` as the fallback
-            "rcarriga/nvim-notify",
+            {
+                "rcarriga/nvim-notify",
+                opts = function()
+                    local bg = vim.api.nvim_get_hl(0, { name = "Normal" }).bg
+                    local background_colour = bg and bg ~= 0 and string.format("#%06x", bg) or "#000000"
+                    return { background_colour = background_colour }
+                end,
+            },
         },
     },
     {
