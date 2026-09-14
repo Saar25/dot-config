@@ -103,6 +103,8 @@ fi
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+unsetopt autocd
+
 source $HOME/.aliases
 source $HOME/.config/aliases/aliases
 
