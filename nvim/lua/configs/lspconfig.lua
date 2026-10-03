@@ -1,6 +1,9 @@
 require("nvchad.configs.lspconfig").defaults()
 
 vim.lsp.config["vtsls"] = {
+    commands = {
+        ["_typescript.didOrganizeImports"] = function() end,
+    },
     -- shouldn't do this, its only because our project doesn't have tsconfig in its packages, should just add one that extends root base
     root_dir = function(bufnr, on_dir)
         -- Prioritize markers that only exist at the absolute monorepo root

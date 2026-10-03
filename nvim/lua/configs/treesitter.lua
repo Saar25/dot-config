@@ -9,5 +9,6 @@ return {
         "typescript",
         "tsx",
         "kotlin",
+        "prisma",
     },
 }
