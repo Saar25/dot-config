@@ -1,5 +1,11 @@
 local default_opts = require "nvchad.configs.nvimtree"
 
+default_opts.view = {
+    -- width = 30,
+    adaptive_size = true,
+    preserve_window_proportions = true,
+}
+
 default_opts.filesystem_watchers = {
     enable = true,
     ignore_dirs = {
