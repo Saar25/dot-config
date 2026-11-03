@@ -45,6 +45,10 @@ map("n", "<leader>bD", function()
     end
 end, { desc = "Close all buffers" })
 
+vim.keymap.set("n", "K", function()
+    vim.lsp.buf.hover { border = "rounded" }
+end, { desc = "LSP Hover Documentation" })
+
 -- ==========
 -- Toggleterm
 -- ==========
