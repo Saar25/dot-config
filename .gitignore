@@ -15,6 +15,7 @@
 !/k9s/
 !/ccstatusline/
 !/herdr/
+!/btop/
 
 # Ignore OS-specific junk or local lockfiles
 **/.DS_Store
