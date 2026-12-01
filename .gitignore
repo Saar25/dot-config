@@ -16,6 +16,7 @@
 !/ccstatusline/
 !/herdr/
 !/btop/
+!/spotatui/
 
 # Ignore OS-specific junk or local lockfiles
 **/.DS_Store
