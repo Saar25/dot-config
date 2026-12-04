@@ -17,6 +17,7 @@
 !/herdr/
 !/btop/
 !/spotatui/
+!/cava/
 
 # Ignore OS-specific junk or local lockfiles
 **/.DS_Store
