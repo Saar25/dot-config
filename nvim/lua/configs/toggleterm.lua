@@ -25,4 +25,5 @@ end
 return {
     lazygit_terminal = Terminal:new(term_opts "lazygit"),
     lazydocker_terminal = Terminal:new(term_opts "lazydocker"),
+    float_terminal = Terminal:new(term_opts "zsh"),
 }

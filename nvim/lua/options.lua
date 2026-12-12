@@ -8,6 +8,7 @@ o.smartindent = true
 o.tabstop = 4
 o.softtabstop = 4
 o.shiftwidth = 4
+o.shell = "/bin/zsh"
 
 local opt = vim.opt
 opt.clipboard = "unnamedplus"

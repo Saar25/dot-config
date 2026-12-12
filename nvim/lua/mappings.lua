@@ -61,6 +61,10 @@ map({ "n", "t" }, "<leader>ld", function()
     require("configs.toggleterm").lazydocker_terminal:toggle()
 end, { desc = "Toggle Persistent Lazydocker" })
 
+map({ "n", "t" }, "<A-i>", function()
+    require("configs.toggleterm").float_terminal:toggle()
+end, { desc = "Toggle Float Terminal" })
+
 -- ========
 -- Markdown
 -- ========
