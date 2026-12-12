@@ -79,6 +79,7 @@ plugins=(
     sudo
     extract
     command-not-found
+    you-should-use
 
     zsh-autosuggestions
     zsh-syntax-highlighting
