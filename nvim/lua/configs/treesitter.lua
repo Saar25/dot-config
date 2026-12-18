@@ -10,5 +10,6 @@ return {
         "tsx",
         "kotlin",
         "prisma",
+        "buf"
     },
 }

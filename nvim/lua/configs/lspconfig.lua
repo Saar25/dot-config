@@ -29,7 +29,13 @@ vim.lsp.config["vtsls"] = {
     end,
 }
 
-local servers = { "html", "cssls", "vtsls", "kotlin_language_server" }
+vim.lsp.config("buf_ls", {
+    cmd = { "buf", "lsp", "serve" },
+    filetypes = { "proto" },
+    root_markers = { "buf.yaml", ".git" },
+})
+
+local servers = { "html", "cssls", "vtsls", "kotlin_language_server", "buf_ls" }
 vim.lsp.enable(servers)
 
 -- read :h vim.lsp.config for changing options of lsp servers
